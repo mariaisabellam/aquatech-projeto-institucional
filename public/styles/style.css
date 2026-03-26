@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Verdana', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.header {
+    height: 95px;
+    border-bottom: solid 5px #32b9cd;
+    background-color: rgb(6, 6, 6);
+}
+
+.titulo {
+    color: #32b9cd;
+
+}
+
+.navbar {
+    display: flex;
+    margin-left: 10px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #efb661;
+}
+
+.agora {
+    text-decoration: none;
+    color: #f1b254;
+    font-weight: bold;
+
+}
+
+.navbar li {
+    margin-right: 30px;
+    text-decoration: none;
+    color: #efb661;
+    list-style: none;
+}
+
+.banner .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-size: cover;
+    color: #ece3e3;
+    height: 500px;
+    font-size: 30px;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+}
+
+.banner p {
+
+    margin-right: 210px;
+}
+
+
+.main-color {
+    font-weight: bold;
+    color: #ffffff;
+    display: flex;
+
+}
+
+.boxes {
+    background-color: #e4e4e4;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+img {
+    
+    width: 130px;
+    height: 130px;
+}
+
+.boxes .box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    height: 500px;
+    width: 300px;
+    text-align: center;
+}
+
+.box p {
+    font-size: 17px;
+}
+
+.box h4 {
+    color: #ea1784;
+    font-weight: bold;
+}
+
+.footer {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer .container {
+    height: 119px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #32B9CD;
+    color: #ffff;
+    font-size: 19px;
+}
+
+.login{
+    background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 550px;
+    
+    
+}
+
+.card.card-cadastro {
+    background-color: #efecec;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    width: 550px;
+    color: #D57C9B;
+
+    
+}
+
+.card.card-login {
+    background-color: #efecec;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    width: 550px;
+    color: #D57C9B;
+
+    
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 450px;
+    
+}
+
+.botao {
+    background-color: #fa0c87;
+    border-radius: 5px;
+    border: transparent;
+    width: 120px;
+    height: 35px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+   
+
+}
+
+input{
+    margin-bottom: 10px;
+    height: 30px;
+    border-radius: 10px;
+    width: 100%;
+    border: solid 2px #57bac7;
+    text-align: center;
+    font-size: 15px;
+}
+
+.campo span {
+    font-size: 14px;
+    font-weight: bold;
+    width: 100%;
+}
+
+.simulador {
+    background-color: #efecec;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.simulador .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 70%;
+}
+.container h2 {
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    
+    color: #32B9CD;
+    font-weight: bold;
+}
+.simulador .container p {
+    text-align: center;
+    background-color: #f347a0;
+    padding: 10px;
+    border-radius: 10px;
+    color: #1b1b1b;
+    font-weight: 400;
+}
